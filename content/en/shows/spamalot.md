@@ -21,15 +21,18 @@ date_display: "January 21–24, 2027"
 performances:
   - date: 2027-01-21
     time: "7:00 PM"
+    ticket_url: "https://events.hometownticketing.com/boxoffice/westerville/L2VtYmVkL2V2ZW50LzM2OTg%3D"
   - date: 2027-01-22
     time: "7:00 PM"
+    ticket_url: "https://events.hometownticketing.com/boxoffice/westerville/L2VtYmVkL2V2ZW50LzM2OTk%3D"
   - date: 2027-01-23
     time: "7:00 PM"
+    ticket_url: "https://events.hometownticketing.com/boxoffice/westerville/L2VtYmVkL2V2ZW50LzM3MDA%3D"
   - date: 2027-01-24
     time: "2:00 PM"
+    ticket_url: "https://events.hometownticketing.com/boxoffice/westerville/L2VtYmVkL2V2ZW50LzM3MDE%3D"
 venue: "south-auditorium"
 featured: false
 draft: false
 art_color: "#3167bd"
 ---
-Ticket information will be added when it becomes available.
